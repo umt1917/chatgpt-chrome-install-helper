@@ -6,6 +6,10 @@ A simple Windows helper that can help install the official ChatGPT extension in 
 
 The helper uses a Windows Registry entry to register the official ChatGPT Chrome extension through Chrome's external extension installation mechanism.
 
+The included `.reg` file adds the string value `update_url` with the value `https://clients2.google.com/service/update2/crx` under:
+
+`HKEY_CURRENT_USER\Software\Google\Chrome\Extensions\hehggadaopoacecdllhhajmbjkdcmajg`
+
 It does not contain a modified or repackaged extension.
 
 ## Requirements
@@ -14,9 +18,13 @@ It does not contain a modified or repackaged extension.
 - Google Chrome
 - Internet connection
 
+## Tested on
+
+No Windows versions have been verified by this project. Compatibility is not guaranteed.
+
 ## Installation
 
-1. Download the latest ZIP archive from the [Releases](../../releases) page.
+1. [Download the latest ZIP archive](https://github.com/umt1917/chatgpt-chrome-install-helper/releases/latest/download/ChatGPT_Chrome_install_helper.zip).
 2. Extract the archive.
 3. Review the `.reg` file before running it.
 4. Run the registry file and approve the Windows confirmation prompt.
@@ -27,10 +35,12 @@ Installation behavior may vary depending on Chrome and Windows policies.
 
 ## Security
 
-- The registry file modifies Windows Registry settings.
+- The registry file adds the string value `update_url` (`https://clients2.google.com/service/update2/crx`) under:
+  `HKEY_CURRENT_USER\Software\Google\Chrome\Extensions\hehggadaopoacecdllhhajmbjkdcmajg`
 - Always inspect the `.reg` file before running it.
 - The extension is obtained through Google's extension update mechanism.
 - Never run modified files from untrusted sources.
+- See [SECURITY.md](SECURITY.md) for additional safe-handling guidance.
 
 ## Disclaimer
 
