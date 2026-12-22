@@ -22,7 +22,9 @@ Sie enthält keine modifizierte oder neu verpackte Erweiterung.
 
 ## Getestet unter
 
-Dieses Projekt hat keine Windows-Versionen verifiziert. Die Kompatibilität wird nicht garantiert.
+- Betriebssystem: Windows 11
+- Browser: Google Chrome
+- Ergebnis: Vom Projektautor erfolgreich installiert und getestet.
 
 ## Installation
 

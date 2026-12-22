@@ -22,7 +22,9 @@ It does not contain a modified or repackaged extension.
 
 ## Tested on
 
-No Windows versions have been verified by this project. Compatibility is not guaranteed.
+- Operating system: Windows 11
+- Browser: Google Chrome
+- Result: Successfully installed and tested by the project author.
 
 ## Installation
 

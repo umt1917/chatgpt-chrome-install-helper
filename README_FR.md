@@ -22,7 +22,9 @@ Il ne contient aucune extension modifiée ou reconditionnée.
 
 ## Versions testées
 
-Aucune version de Windows n’a été vérifiée par ce projet. La compatibilité n’est pas garantie.
+- Système d’exploitation : Windows 11
+- Navigateur : Google Chrome
+- Résultat : Installation et tests réussis par l’auteur du projet.
 
 ## Installation
 
