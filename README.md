@@ -1,41 +1,43 @@
 # ChatGPT Chrome Install Helper
 
-A small Windows helper for users who have trouble installing or accessing the official ChatGPT extension in Google Chrome.
+A simple Windows helper that can help install the official ChatGPT extension in Google Chrome when the usual installation process doesn't work.
 
-## What is this?
+## How it works
 
-This project provides a Windows Registry helper (`.reg`) intended to register the official ChatGPT Chrome extension for installation through Chrome's external extension update mechanism.
+The helper uses a Windows Registry entry to register the official ChatGPT Chrome extension through Chrome's external extension installation mechanism.
 
-**This is not the extension itself.** It does not contain modified or repackaged ChatGPT extension files.
-
-## Important Security Notice
-
-- The helper modifies the Windows Registry.
-- Only use registry files you have inspected and understand.
-- Review the `.reg` file before running it.
-- Do not run registry files from untrusted sources.
-- This project is unofficial and is not affiliated with or endorsed by OpenAI or Google.
+It does not contain a modified or repackaged extension.
 
 ## Requirements
 
 - Windows
 - Google Chrome
-- An internet connection
+- Internet connection
 
 ## Installation
 
-Installation instructions will be added after the registry configuration has been reviewed and verified.
+1. Download the latest ZIP archive from the [Releases](../../releases) page.
+2. Extract the archive.
+3. Review the `.reg` file before running it.
+4. Run the registry file and approve the Windows confirmation prompt.
+5. Restart Google Chrome if necessary.
+6. Check whether the official ChatGPT extension has appeared in Chrome.
 
-Do not run any registry file until you understand exactly what it changes.
+Installation behavior may vary depending on Chrome and Windows policies.
+
+## Security
+
+- The registry file modifies Windows Registry settings.
+- Always inspect the `.reg` file before running it.
+- The extension is obtained through Google's extension update mechanism.
+- Never run modified files from untrusted sources.
 
 ## Disclaimer
 
-This project is provided "as is", without warranties of any kind.
+This is an unofficial community project. It is not affiliated with, endorsed by, or supported by OpenAI or Google.
 
-The author is not responsible for issues caused by modifying the Windows Registry or using this helper.
-
-ChatGPT is a trademark of OpenAI. Google Chrome is a trademark of Google LLC.
+Use at your own risk. The author is not responsible for problems caused by modifying the Windows Registry.
 
 ## License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+MIT License. See [LICENSE](LICENSE).
