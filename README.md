@@ -1,5 +1,7 @@
 # ChatGPT Chrome Install Helper
 
+**Languages:** [English](README.md) | [Русский](README_RU.md) | [Deutsch](README_DE.md) | [Español](README_ES.md) | [Français](README_FR.md) | [简体中文](README_ZH.md)
+
 A simple Windows helper that can help install the official ChatGPT extension in Google Chrome when the usual installation process doesn't work.
 
 ## How it works
